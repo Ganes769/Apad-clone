@@ -1,4 +1,5 @@
 import DashBoardContent from "@/components/DashboardComponent";
+import MaintenanceContent from "@/components/MaintenanceContent";
 import DynamicTabs, { Tab } from "@/src/components/DynamicTabs";
 import NavigationMenu from "@/src/components/nav-menu";
 import SimpleStat from "@/src/components/simple-stat";
@@ -29,7 +30,7 @@ const tabs: Tab[] = [
     label: "Main Dashboard",
     content: <DashBoardContent />,
   },
-  { id: "maintenance", label: "Maintenance", content: <div>maintenenace</div> },
+  { id: "maintenance", label: "Maintenance", content: <MaintenanceContent /> },
 ];
 
 export default function Dashboard() {
